@@ -1,0 +1,9 @@
+toml
+[versions]
+# ... other versions ...
+mapboxAnnotationPlugin = "11.4.1" // Use the same version as the Mapbox SDK
+
+[plugins]
+# ... other plugins ...
+mapbox-annotation = { id = "com.mapbox.maps.plugin-annotation", version.ref = "mapboxAnnotationPlugin" }
+    

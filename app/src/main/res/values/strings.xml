@@ -1,0 +1,132 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Rutas Turísticas</string>
+
+    <!-- Menú -->
+    <string name="menu_rutas">Rutas</string>
+    <string name="menu_mapa">Mapa</string>
+    <string name="menu_puntos_local">Puntos (Local)</string>
+    <string name="menu_about">Acerca de</string>
+
+    <!-- ✅ Cambiado: Admin API -> Add ruta (API) -->
+    <string name="menu_admin_api">Add ruta (API)</string>
+
+    <!-- ✅ Nuevo: ver puntos de interés (solo listado) -->
+    <string name="menu_puntos_interes">Puntos de interés</string>
+
+    <!-- ✅ Nuevo: admin puntos (CRUD) -->
+    <string name="menu_puntos_api">Puntos (API) - Admin</string>
+
+    <!-- Generales -->
+    <string name="save">Guardar</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="add">Añadir</string>
+    <string name="ok">OK</string>
+
+    <!-- Mensajes comunes -->
+    <string name="error_api">Error de API</string>
+    <string name="error_network">Fallo de red</string>
+    <string name="created">Creado</string>
+    <string name="updated">Actualizado</string>
+    <string name="deleted">Eliminado</string>
+
+    <!-- Splash -->
+    <string name="splash_title">Rutas Turísticas App</string>
+    <string name="splash_logo_cd">Logo de la aplicación</string>
+
+    <!-- About -->
+    <string name="about_logo_cd">Logo</string>
+    <string name="about_title">Acerca de</string>
+    <string name="about_desc">Aplicación Android que consume una API de rutas turísticas, con CRUD local y mapas.</string>
+
+    <!-- Admin rutas -->
+    <string name="admin_create_route">Crear ruta</string>
+
+    <!-- Detail -->
+    <string name="detail_title_placeholder">Detalle</string>
+    <string name="detail_info_placeholder">Información</string>
+    <string name="detail_location">Ubicación</string>
+    <string name="detail_favorite_btn">Añadir a favoritos</string>
+
+    <!-- Rutas (Form) -->
+    <string name="route_form_title">Formulario de ruta</string>
+    <string name="route_title">Título</string>
+    <string name="route_difficulty">Dificultad</string>
+    <string name="route_distance">Distancia (km)</string>
+    <string name="route_duration">Duración (min)</string>
+    <string name="route_date">Fecha (YYYY-MM-DD)</string>
+    <string name="route_public">Pública</string>
+    <string name="save_route">Guardar ruta</string>
+    <string name="fill_all_fields">Por favor, rellena todos los campos</string>
+    <string name="invalid_number_format">Formato de número incorrecto</string>
+
+    <!-- Placeholders items -->
+    <string name="route_title_placeholder">Título</string>
+    <string name="route_info_placeholder">Info</string>
+    <string name="route_date_placeholder">Fecha: 2026-01-09</string>
+
+    <!-- Puntos Local -->
+    <string name="local_point_add">Añadir punto local</string>
+    <string name="local_point_name">Nombre</string>
+    <string name="local_point_lat">Latitud</string>
+    <string name="local_point_lng">Longitud</string>
+    <string name="local_point_visited">Visitado</string>
+    <string name="local_point_name_placeholder">Nombre</string>
+    <string name="local_point_coords_placeholder">Lat, Lng</string>
+
+    <!-- ✅ Títulos pantallas Puntos Local -->
+    <string name="local_points_title">Puntos guardados (Local)</string>
+    <string name="local_point_form_title">Punto local</string>
+
+    <!-- Login -->
+    <string name="login_icon_cd">Icono de login</string>
+    <string name="login_welcome">Bienvenido</string>
+    <string name="login_username">Usuario</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_submit">Entrar</string>
+
+    <!-- ContentDescriptions -->
+    <string name="cd_edit_route">Editar ruta</string>
+    <string name="cd_delete_route">Eliminar ruta</string>
+    <string name="cd_local_point_icon">Icono de punto local</string>
+    <string name="cd_toggle_visited">Marcar como visitado</string>
+
+    <!-- ✅ Puntos API -->
+    <string name="add_punto_api">Añadir punto (API)</string>
+    <string name="puntos_api_title">Puntos (API) - Admin</string>
+    <string name="puntos_interes_title">Puntos de interés</string>
+
+    <string name="punto_form_title_add">Nuevo punto (API)</string>
+    <string name="punto_form_title_edit">Editar punto (API)</string>
+
+    <string name="punto_nombre">Nombre</string>
+    <string name="punto_lat">Latitud</string>
+    <string name="punto_lng">Longitud</string>
+    <string name="punto_puntuacion">Puntuación media (0-5)</string>
+    <string name="punto_categoria_id">Categoría ID</string>
+    <string name="punto_abierto">Abierto actualmente</string>
+
+    <string name="punto_save">Guardar punto</string>
+
+    <!-- ✅ Accesibilidad puntos API -->
+    <string name="cd_edit_punto">Editar punto</string>
+    <string name="cd_delete_punto">Eliminar punto</string>
+
+    <!-- Diálogos de confirmación -->
+    <string name="confirmar_eliminacion">Confirmar eliminación</string>
+    <string name="confirmar_actualizacion">Confirmar actualización</string>
+
+    <string name="mensaje_eliminar_ruta">¿Estás seguro de que deseas eliminar la ruta \"%1$s\"? Esta acción no se puede deshacer.</string>
+    <string name="mensaje_eliminar_punto">¿Estás seguro de que deseas eliminar el punto \"%1$s\"? Esta acción no se puede deshacer.</string>
+    <string name="mensaje_actualizar_punto">¿Confirmas que deseas actualizar el punto \"%1$s\"?</string>
+
+    <string name="eliminar">Eliminar</string>
+    <string name="actualizar">Actualizar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <string name="ruta_eliminada">Ruta eliminada correctamente</string>
+    <string name="punto_eliminado">Punto eliminado correctamente</string>
+    <string name="punto_actualizado">Punto actualizado correctamente</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_mapa"
+        android:title="@string/menu_mapa" />
+    <item
+        android:id="@+id/menu_puntos_local"
+        android:title="@string/menu_puntos_local" />
+    <item
+        android:id="@+id/menu_rutas"
+        android:title="@string/menu_rutas" />
+    <item
+        android:id="@+id/menu_puntos_interes"
+        android:title="Puntos de interés"
+        android:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_admin_rutas"
+        android:title="Add ruta (API)" />
+    <item
+        android:id="@+id/menu_puntos_api"
+        android:title="@string/add_punto_api"
+        android:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_about"
+        android:title="@string/menu_about" />
+</menu>

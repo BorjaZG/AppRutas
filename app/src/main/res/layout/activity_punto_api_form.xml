@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="122dp">
+
+
+        <EditText
+            android:id="@+id/et_punto_nombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/punto_nombre" />
+
+        <EditText
+            android:id="@+id/et_punto_lat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/punto_lat"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/et_punto_lng"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/punto_lng"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/et_punto_puntuacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/punto_puntuacion"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp"/>
+
+        <Spinner
+            android:id="@+id/sp_categoria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="10dp"/>
+
+        <CheckBox
+            android:id="@+id/cb_punto_abierto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/punto_abierto"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btn_punto_guardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/save"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btn_punto_eliminar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/eliminar"
+            android:backgroundTint="@android:color/holo_red_dark"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="8dp"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>
