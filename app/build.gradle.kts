@@ -64,4 +64,6 @@ dependencies {
 
     // MAPBOX
     implementation("com.mapbox.maps:android:10.16.0")
+
+    implementation("com.google.android.material:material:1.11.0")
 }
