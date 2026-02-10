@@ -122,6 +122,11 @@
     <string name="mensaje_eliminar_punto">¿Estás seguro de que deseas eliminar el punto \"%1$s\"? Esta acción no se puede deshacer.</string>
     <string name="mensaje_actualizar_punto">¿Confirmas que deseas actualizar el punto \"%1$s\"?</string>
 
+    <string name="info_icon">Icono de información</string>
+    <string name="calendar_icon">Icono de calendario</string>
+    <string name="location_icon">Icono de ubicación</string>
+    <string name="route_icon">Icono de ruta</string>
+
     <string name="eliminar">Eliminar</string>
     <string name="actualizar">Actualizar</string>
     <string name="cancelar">Cancelar</string>

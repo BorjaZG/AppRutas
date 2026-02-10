@@ -15,6 +15,7 @@ import com.svalero.apprutasturisticas.dto.PuntoInteresDto;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.HashMap;
+import java.util.Locale;
 import java.util.Map;
 
 
@@ -64,12 +65,14 @@ public class PuntoApiAdapter extends RecyclerView.Adapter<PuntoApiAdapter.VH> {
             nombreCat = categoriasMap.get(catId);
         }
 
-        String info =
-                "Lat: " + p.getLatitud() +
-                        " · Lng: " + p.getLongitud() +
-                        " · Score: " + p.getPuntuacionMedia() +
-                        " · Abierto: " + (p.isAbiertoActualmente() ? "Sí" : "No") +
-                        " · Categoría: " + nombreCat;
+        String info = String.format(Locale.getDefault(),
+                "Lat: %.4f · Lng: %.4f · Score: %.1f · %s · %s",
+                p.getLatitud(),
+                p.getLongitud(),
+                p.getPuntuacionMedia(),
+                p.isAbiertoActualmente() ? "Abierto" : "Cerrado",
+                p.getCategoriaId()
+        );
 
         h.tvInfo.setText(info);
 

@@ -1,5 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- ✅ Colores básicos -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- ✅ Material Design 3 - Color Palette (Tema Turismo/Viajes) -->
+    <!-- Basado en azul turquesa y verde para apps de viajes -->
+
+    <!-- Primary (Azul turquesa) -->
+    <color name="md_theme_primary">#006B7D</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#A8EDFF</color>
+    <color name="md_theme_onPrimaryContainer">#001F26</color>
+
+    <!-- Secondary (Verde esmeralda) -->
+    <color name="md_theme_secondary">#4A6267</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#CCE8ED</color>
+    <color name="md_theme_onSecondaryContainer">#051F23</color>
+
+    <!-- Tertiary (Naranja cálido para puntos de interés) -->
+    <color name="md_theme_tertiary">#995A00</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#FFDDB5</color>
+    <color name="md_theme_onTertiaryContainer">#331B00</color>
+
+    <!-- Error (Rojo Material) -->
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+
+    <!-- Background & Surface -->
+    <color name="md_theme_background">#FAFDFD</color>
+    <color name="md_theme_onBackground">#191C1D</color>
+    <color name="md_theme_surface">#FAFDFD</color>
+    <color name="md_theme_onSurface">#191C1D</color>
+    <color name="md_theme_surfaceVariant">#DBE4E6</color>
+    <color name="md_theme_onSurfaceVariant">#3F484A</color>
+
+    <!-- Outline -->
+    <color name="md_theme_outline">#6F797B</color>
+    <color name="md_theme_outlineVariant">#BFC8CA</color>
+
+    <!-- ✅ Colores adicionales para estados -->
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="info_blue">#2196F3</color>
+
+    <!-- ✅ Colores para items -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="ripple_color">#20006B7D</color>
 </resources>

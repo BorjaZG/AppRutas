@@ -126,6 +126,11 @@
     <string name="actualizar">Update</string>
     <string name="cancelar">Cancel</string>
 
+    <string name="info_icon">Info Icon</string>
+    <string name="calendar_icon">Calendar Icon</string>
+    <string name="location_icon">GPS Icon</string>
+    <string name="route_icon">Route Icon</string>
+
     <string name="ruta_eliminada">Route deleted successfully</string>
     <string name="punto_eliminado">Point deleted successfully</string>
     <string name="punto_actualizado">Point updated successfully</string>

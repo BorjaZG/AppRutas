@@ -13,6 +13,7 @@ import com.svalero.apprutasturisticas.dto.PuntoInteresDto;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 
 public class PuntosInteresListAdapter extends RecyclerView.Adapter<PuntosInteresListAdapter.VH> {
 
@@ -37,12 +38,14 @@ public class PuntosInteresListAdapter extends RecyclerView.Adapter<PuntosInteres
 
         h.tvNombre.setText(p.getNombre());
 
-        String info =
-                "Lat: " + p.getLatitud() +
-                " · Lng: " + p.getLongitud() +
-                " · Score: " + p.getPuntuacionMedia() +
-                " · Abierto: " + (p.isAbiertoActualmente() ? "Sí" : "No") +
-                " · CatId: " + p.getCategoriaId();
+        String info = String.format(Locale.getDefault(),
+                "Lat: %.4f · Lng: %.4f · Score: %.1f · %s · %s",
+                p.getLatitud(),
+                p.getLongitud(),
+                p.getPuntuacionMedia(),
+                p.isAbiertoActualmente() ? "Abierto" : "Cerrado",
+                p.getCategoriaId()
+        );
 
         h.tvInfo.setText(info);
     }
