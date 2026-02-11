@@ -67,7 +67,6 @@ public class PuntosLocalAdapter extends RecyclerView.Adapter<PuntosLocalAdapter.
             }
         });
 
-        // ✅ CORREGIDO: MaterialButton en lugar de ImageView
         h.btnDelete.setOnClickListener(v -> {
             if (listener != null) {
                 listener.onDelete(punto);
